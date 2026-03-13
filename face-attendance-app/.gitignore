@@ -1,0 +1,103 @@
+# Dart/Flutter
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+pubspec.lock
+build/
+.pub-cache/
+.pub/
+
+# iOS/macOS
+ios/Pods/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/Flutter/flutter_export_environment.sh
+
+# Android
+android/local.properties
+android/gradle-wrapper.jar
+android/.gradle/
+android/captures/
+android/gradlew.bat
+android/gradlew
+android/.idea/
+android/*.iml
+android/*.jks
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-project
+*.sublime-workspace
+*.iml
+.DS_Store
+
+# Configuration Files
+# Local/temporary markdown files (not part of official documentation)
+*.md.bak
+*.md.tmp
+TEMP_*.md
+_*.md
+temp_*.md
+
+# Environment & Credentials
+# CRITICAL: Never commit .env files - they contain sensitive API keys/credentials
+.env
+.env.local
+.env.*.local
+.env.production
+.env.development
+firebase_key.json
+google-services.json
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+*.mode1v3
+*.mode2v3
+*.moved-aside
+*.pbxuser
+*.perspectivev3
+**/*.hmap
+**/*.ipa
+**/*.dSYM/
+**/*.dSYM.zip
+
+# Windows
+windows/flutter/ephemeral/
+windows/flutter/generated_plugins.cmake
+windows/flutter/generated_plugin_symlink_dir
+windows/flutter/flutter_windows.dll
+
+# Web
+web/dart_service_worker.js
+
+# Environment
+.env
+.env.local
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Build output
+*.apk
+*.jks
+*.keystore
+*.aab
+
+# Logs
+*.log
+
+# Coverage
+coverage/
+.coverage/
+
+# Cache
+.cache/
+*.cache

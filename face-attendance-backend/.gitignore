@@ -1,0 +1,97 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment & Configuration
+# IMPORTANT: Never commit .env files - they contain sensitive credentials
+.env
+.env.local
+.env.*.local
+.env.production
+.env.development
+
+# Database Files
+# IMPORTANT: Never commit database files - they contain user/attendance data
+*.db
+*.sqlite
+*.sqlite3
+attendance.db
+users_db.pkl
+users_db.pkl.tmp*
+*.pkl.tmp*
+*.db-journal
+*.xlsx
+attendance_logs.xlsx
+
+# Temporary Markdown Files
+# Local/draft markdown files (not part of official documentation)
+*.md.bak
+*.md.tmp
+TEMP_*.md
+_*.md
+temp_*.md
+
+# Models & Large Binary Files
+# CRITICAL: These are downloaded separately - too large for GitHub
+models/
+buffalo_l/
+*.onnx
+*.zip
+*.pt
+*.pth
+*.pkl
+
+# Runtime & Temporary
+*.log
+*.pid
+*.seed
+*.lock
+tempfile/
+temp_files/
+cache/
+.cache/
+
+# OS
+.DS_Store
+Thumbs.db
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+
+# Logs
+*.log
+logs/
+
+# Cache
+.cache/
+*.cache

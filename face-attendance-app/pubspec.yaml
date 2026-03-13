@@ -1,0 +1,38 @@
+name: attendance_app_flutter
+description: "Phone camera attendance app (student registration + teacher monitoring)"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.0.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # State + persistence
+  provider: ^6.1.2
+  shared_preferences: ^2.3.2
+
+  # Networking
+  http: ^1.2.2
+
+  # Camera + images
+  camera: ^0.11.0
+  image_picker: ^1.1.2
+  path_provider: ^2.1.4
+  flutter_image_compress: ^2.4.0
+
+  # Formatting
+  intl: ^0.19.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
