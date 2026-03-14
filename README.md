@@ -1,4 +1,4 @@
-# FaceProcessorControlCenter 
+# Facial Recognition Based Attendance System
 
 This repository contains the backend, mobile app, and the Windows control center build assets for a local-first face recognition attendance system.
 
