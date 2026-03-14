@@ -1,4 +1,4 @@
-# FaceProcessorControlCenter (GitHub Ready)
+# FaceProcessorControlCenter 
 
 This repository contains the backend, mobile app, and the Windows control center build assets for a local-first face recognition attendance system.
 
