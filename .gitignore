@@ -1,0 +1,102 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+env/
+venv/
+ENV/
+.venv/
+build/
+dist/
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node / Flutter / Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+
+# Android
+android/.gradle/
+android/local.properties
+android/gradlew
+android/gradlew.bat
+android/*.iml
+android/*.jks
+android/*.keystore
+android/captures/
+
+# iOS/macOS
+ios/Pods/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/Flutter/flutter_export_environment.sh
+
+# Windows
+windows/flutter/ephemeral/
+windows/flutter/generated_plugins.cmake
+windows/flutter/generated_plugin_symlink_dir
+windows/flutter/flutter_windows.dll
+
+# Web
+web/dart_service_worker.js
+
+# Environment / Secrets
+.env
+.env.*
+.env.local
+.env.*.local
+.env.production
+.env.development
+firebase_key.json
+google-services.json
+
+# Databases / Runtime Files
+*.db
+*.sqlite
+*.sqlite3
+attendance.db
+users_db.pkl
+users_db.pkl.tmp*
+*.pkl.tmp*
+*.db-journal
+*.xlsx
+attendance_logs.xlsx
+
+# Models / Large Binaries
+models/
+buffalo_l/
+*.onnx
+*.pt
+*.pth
+*.zip
+
+# Logs / Temp
+*.log
+logs/
+*.pid
+*.seed
+*.lock
+tempfile/
+temp_files/
+cache/
+.cache/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-project
+*.sublime-workspace
