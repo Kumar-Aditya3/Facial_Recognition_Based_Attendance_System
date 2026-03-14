@@ -1,6 +1,8 @@
 # Facial Recognition Based Attendance System
 
+
 This repository contains the backend, mobile app, and the Windows control center build assets for a local-first face recognition attendance system. It does not contain the Buffalo L model from insightface due to GitHub limitations and they must be downloaded by the user separately to make the model compile and run properly.
+
 
 ## What It Does
 - Registers users from multiple face images
@@ -112,5 +114,6 @@ Small-scale deployments benefit from Tailscale because it removes the need for p
 Security features include end-to-end encryption, device authentication, key rotation, ACL-based access control, and optional device posture checks. These controls reduce exposure compared to public IP access and align with the project offline-first design.
 
 With Tailscale, the system can operate without a traditional internet deployment. The backend remains on-premises; remote access is provided through the Tailscale overlay network rather than a public endpoint.
-#   F a c i a l _ R e c o g n i t i o n _ B a s e d _ A t t e n d a n c e _ S y s t e m  
+#   F a c i a l _ R e c o g n i t i o n _ B a s e d _ A t t e n d a n c e _ S y s t e m 
+ 
  
